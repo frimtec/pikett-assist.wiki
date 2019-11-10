@@ -8,7 +8,8 @@ Especially the two following features are critical for a reliable use of PAssist
 The following matrix shows whether PAssist runs smoothly or not on the following devices.
 If you have feedback about your own device, not listed here, please let me know ([frimtec@gmx.ch](mailto:frimtec@gmx.ch)).
 
+|:--------------:|:---------------:|:------:|:------------:|
 | Device         | Android Version | Tested | Known issues |
-| -------------- |:---------------:|:------:|:------------:|
+|:--------------:|:---------------:|:------:|:------------:|
 | Google Pixel 2 | Android 10      | yes    | none         |
 | Nokia 7.1      | Android 9       | yes    | none         |

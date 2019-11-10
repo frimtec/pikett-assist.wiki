@@ -5,3 +5,6 @@ PAssist is only reliable when the device, where it runs on it, complies to the A
 
 The following matrix shows whether PAssist runs smoothly or not on the folowing devices.
 If you have feedback about your own device, not listed here, please  let me know ([frimtec@gmx.ch](mailto:frimtec@gmx.ch)).
+
+| Device        | Android Version | Feature 1 | Feature 2 |
+| ------------- |:---------------:|:---------:|:---------:|

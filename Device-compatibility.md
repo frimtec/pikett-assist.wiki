@@ -12,5 +12,6 @@ If you have feedback about your own device, not listed here, please let me know 
 | :--- | :----: |:----: |:--- |
 | Google Pixel 2 | 10 | yes | |
 | Nokia 7.1      | 9  | yes | |
-| Huawei P20 Pro | 9  | yes | (!) SMS are not delivered reliable during deep sleep mode.|
+| Samsung Galaxy Note 10 | 9  | yes | When screen is locked, alarm overlays are suppressed after 10 seconds.|
+| Huawei P20 Pro | 9  | yes | SMS are not delivered reliable during deep sleep mode.|
 

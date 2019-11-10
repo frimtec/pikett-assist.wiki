@@ -10,7 +10,7 @@ If you have feedback about your own device, not listed here, please let me know 
 
 | Device | Android Version | Tested | Known issues |
 | :--- | :----: |:----: |:--- |
-| Google Pixel 2 | 10 | yes | none |
-| Nokia 7.1      | 9  | yes | none |
+| Google Pixel 2 | 10 | yes | |
+| Nokia 7.1      | 9  | yes | |
 | Huawei P20 Pro | 9  | yes | (!) SMS are not delivered reliable during deep sleep mode.|
 

@@ -9,6 +9,12 @@ The following matrix shows whether PAssist runs smoothly or not on the following
 If you have feedback about your own device, not listed here, please let me know ([frimtec@gmx.ch](mailto:frimtec@gmx.ch)).
 
 | Device | Android Version | Tested | Known issues |
+|--------|:---------------:|:------:|--------------|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+| Device | Android Version | Tested | Known issues |
 | :--- | :----: |:----: |:--- |
 | Google Pixel 2 | 10 | yes | none |
 | Nokia 7.1      | 9  | yes | none |

@@ -1,10 +1,14 @@
 # Device compatibility
-PAssist is only reliable when the device, where it runs on it, complies to the Android specifications for the two following features:
-1. On an SMS_RECEIVED event, the received SMS must be notified to all registered broadcast receivers, independently of the current sleep state.
-1. It must not suppress screen overlays even when the screen is locked.
+PAssist is only reliable when the device is compliment to the original Android specification. 
 
-The following matrix shows whether PAssist runs smoothly or not on the folowing devices.
-If you have feedback about your own device, not listed here, please  let me know ([frimtec@gmx.ch](mailto:frimtec@gmx.ch)).
+Especially the two following features are critical for a reliable use of PAssist:
+1. On an SMS_RECEIVED event, the received SMS must be notified to all registered broadcast receivers, independently of the current sleep state (e.g. Huawaei devices have a very aggressive battery optimization mode, which can hinder the proper delivery of SMS to registered apps during deep-sleep mode).
+1. It must not suppress screen overlays when the screen is locked (e.g. some Samsung devices suppress apps in the lock mode after some delay).
 
-| Device        | Android Version | Feature 1 | Feature 2 |
-| ------------- |:---------------:|:---------:|:---------:|
+The following matrix shows whether PAssist runs smoothly or not on the following devices.
+If you have feedback about your own device, not listed here, please let me know ([frimtec@gmx.ch](mailto:frimtec@gmx.ch)).
+
+| Device         | Android Version | Tested | Known issues |
+| -------------- |:---------------:|:------:|:------------:|
+| Google Pixel 2 | Android 10      | yes    | none         |
+| Nokia 7.1      | Android 9       | yes    | none         |

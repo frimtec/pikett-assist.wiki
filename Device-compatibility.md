@@ -8,10 +8,10 @@ Especially the two following features are critical for a reliable use of PAssist
 The following matrix shows whether PAssist runs smoothly or not on the following devices.
 If you have feedback about your own device not listed here or if you know of a workaround for a listed issue, please let me know ([frimtec@gmx.ch](mailto:frimtec@gmx.ch)).
 
-| Device | Android Version | Known issues |
-| :--- | :----:|:--- |
-| Google Pixel 2 | 9/10 | :sunny: |
-| Nokia 6.1      | 9  | :sunny: |
-| Samsung Galaxy Note 10 | 9 | :cloud: When screen is locked, alarm overlays are suppressed after 10 seconds.| 
-| Huawei P20 Pro | 9  | :zap: SMS are not delivered reliable during deep sleep mode.|
+| Device | Android Version | Compatibility | Known issues |
+| :--- |:----:||:----:|:--- |
+| Google Pixel 2 | 9/10 | :sunny: ||
+| Nokia 6.1      | 9  | :sunny: ||
+| Samsung Galaxy Note 10 | 9 | :cloud: | When screen is locked, alarm overlays are suppressed after 10 seconds.| 
+| Huawei P20 Pro | 9  | :zap: | SMS are not delivered reliable during deep sleep mode.|
 

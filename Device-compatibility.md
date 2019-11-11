@@ -28,5 +28,6 @@ If you have feedback about your own device not listed here or if you know of a w
    * Set the on-call state to "manually on" via the context menu. 
 1. Lock the phone and let it untouched for about two hours - to ensure the device is in deep sleep mode.
 1. Send an SMS from the operations center phone number to your phone under test.
-1. Test for feature F1: Within a few seconds, PAssist must race an on-call alarm.   
-1. Test for feature F2: The on-call alarm should stay visible on the screen and the ringtone should keep on playing as long as you don't confirm the alarm with the swipe button.
+1. Test for the critical features:
+   * F1: Within a few seconds, PAssist must start the on-call alarm.   
+   * F2: The on-call alarm should stay visible on the screen and the ringtone should keep on playing as long as you don't confirm the alarm with the swipe button.

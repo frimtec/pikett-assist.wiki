@@ -1,4 +1,3 @@
-# Device compatibility
 PAssist is only reliable when the device is compliment to the original Android specification. 
 
 Especially the two following features are critical for a reliable use of PAssist:

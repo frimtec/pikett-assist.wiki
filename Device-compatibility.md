@@ -8,7 +8,7 @@ Especially the two following features are critical for a reliable use of PAssist
 1. F2: It must not suppress screen overlays when the screen is locked (e.g. some Samsung devices suppress apps in the lock mode after some delay).
 
 The following matrix shows whether PAssist runs smoothly or not on the following devices.
-If you have feedback about your own device not listed here or if you know of a workaround for a listed issue, please let me know ([frimtec@gmx.ch](mailto:frimtec@gmx.ch)).
+If you have feedback about your own device not listed here or if you know of a workaround for a listed issue, please let me know [frimtec@gmx.ch](mailto:frimtec@gmx.ch).
 
 ***
 
@@ -30,4 +30,6 @@ If you have feedback about your own device not listed here or if you know of a w
 1. Send an SMS from the operations center phone number to your phone under test.
 1. Test for the critical features:
    * F1: Within a few seconds, PAssist must start the on-call alarm.   
-   * F2: The on-call alarm should stay visible on the screen and the ringtone should keep on playing as long as you don't confirm the alarm with the swipe button.
+   * F2: The on-call alarm should stay visible on the screen and the ringtone should keep on playing as long as you don't confirm the alarm with the swipe button. 
+     
+        ![On-call alert view](https://github.com/frimtec/pikett-assist/blob/master/images/PAssist_02.png)

@@ -1,4 +1,4 @@
-PAssist is only reliable when the device is compliment to the original Android specification. 
+PAssist is only reliable when the device is complient to the original Android specification. 
 
 ***
 

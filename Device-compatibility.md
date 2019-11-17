@@ -13,12 +13,12 @@ If you have feedback about your own device not listed here or if you know of a w
 ***
 
 ## Device/Compatibility table
-| Device | Android Version | Compatibility | Known issues |
-| :--- |:----:|:----:|:--- |
-| Google Pixel 2 | 9/10 | :sunny: | |
-| Nokia 6.1      | 9  | :sunny: | |
-| Samsung Galaxy Note 10 | 9 | :cloud: | F2) When screen is locked, alarm overlays are suppressed after 10 seconds.| 
-| Huawei P20 Pro | 9  | :zap: | F1) SMS are not delivered reliable during deep sleep mode.|
+| Device | Android Version | Compatibility | Known issues | Workaround |
+| :--- |:----:|:----:|:--- |:--- |
+| Google Pixel 2 | 9/10 | :sunny: | | |
+| Nokia 6.1      | 9  | :sunny: | | |
+| Samsung Galaxy Note 10 | 9 | :cloud: | F2) When screen is locked, alarm overlays are suppressed after 10 seconds.| |
+| Huawei P20 Pro | 9  | :zap: | F1) SMS are not delivered reliable during deep sleep mode.| |
 
 ***
 

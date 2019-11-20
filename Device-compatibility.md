@@ -15,6 +15,7 @@ If you have feedback about your own device not listed here or if you know of a w
 ## Device/Compatibility table
 | Device | Android Version | Compatibility | Known issues | Workaround |
 | :--- |:----:|:----:|:--- |:--- |
+| Google Pixel 4 | 10 | :sunny: | | |
 | Google Pixel 2 | 9/10 | :sunny: | | |
 | Nokia 6.1      | 9  | :sunny: | | |
 | Huawei P20 Pro | 9  | :sunny: | F1) SMS are not delivered reliable during deep sleep mode.| Use PAssist Version >= 1.2.3. |

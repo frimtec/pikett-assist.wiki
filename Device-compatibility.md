@@ -22,6 +22,7 @@ If you have feedback about your own device not listed here or if you know of a w
 | Samsung Galaxy S8 | 9  | :sunny: | | |
 | Sony Xperia XZ2 | 9  | :sunny: | | |
 | Huawei P20 Pro | 9  | :sunny: | F1) SMS are not delivered reliable during deep sleep mode.| Use PAssist Version >= 1.2.3. |
+| Huawei P9 | 7  | :sunny: | F1) SMS are not delivered reliable during deep sleep mode.| Use PAssist Version >= 1.2.3. |
 | Samsung Galaxy Note 10 | 9 | :cloud: | F2) When screen is locked, alarm overlays are suppressed after 10 seconds.| |
 
 ***

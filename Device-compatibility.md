@@ -3,9 +3,8 @@ PAssist is only reliable when the device is complient to the original Android sp
 ***
 
 ## Potential issues
-Especially the two following features are critical for a reliable use of PAssist:
+Especially the following features are critical for a reliable use of PAssist:
 * F1) On an SMS_RECEIVED event, the received SMS must be notified to all registered broadcast receivers, independently of the current sleep state (e.g. Huawei devices have a very aggressive battery optimization mode, which can hinder the proper delivery of SMS to registered apps during deep-sleep mode).
-* F2) It must not suppress screen overlays when the screen is locked (e.g. some Samsung devices suppress apps in the lock mode after some delay).
 
 The following table shows whether PAssist runs smoothly or not on the listed devices.
 If you have feedback about your own device not listed here or if you know of a workaround for a listed issue, please let me know [frimtec@gmx.ch](mailto:frimtec@gmx.ch).
@@ -23,7 +22,7 @@ If you have feedback about your own device not listed here or if you know of a w
 | Sony Xperia XZ2 | 9  | :sunny: | | |
 | Huawei P20 Pro | 9  | :sunny: | | |
 | Huawei P9 | 7  | :sunny: | | |
-| Samsung Galaxy Note 10 | 9 | :cloud: | F2) When screen is locked, alarm overlays are suppressed after 10 seconds.| |
+| Samsung Galaxy Note 10 | 9 | :sunny: | | |
 
 ***
 
@@ -36,7 +35,5 @@ If you have feedback about your own device not listed here or if you know of a w
 1. Lock the phone and let it untouched for about an hour - to ensure the device is in deep sleep mode.
 1. Send an SMS from the operations center phone number to your phone under test.
 1. Test for the critical features:
-   * F1: Within a few seconds, PAssist must start the on-call alarm.   
-   * F2: The on-call alarm should stay visible on the screen and the ringtone should keep on playing as long as you don't confirm the alarm with the swipe button. 
-     
+   * F1: Within a few seconds, PAssist must start the on-call alarm.
         ![On-call alert view](https://github.com/frimtec/pikett-assist/blob/master/images/PAssist_02.png)

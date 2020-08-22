@@ -36,4 +36,5 @@ If you have feedback about your own device not listed here or if you know of a w
 1. Send an SMS from the operations center phone number to your phone under test.
 1. Test for the critical features:
    * F1: Within a few seconds, PAssist must start the on-call alarm.
-        ![On-call alert view](https://github.com/frimtec/pikett-assist/blob/master/images/PAssist_02.png)
+
+![On-call alert view](https://github.com/frimtec/pikett-assist/blob/master/images/PAssist_02.png)

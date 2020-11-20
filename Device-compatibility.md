@@ -15,8 +15,8 @@ If you have feedback about your own device not listed here or if you know of a w
 | Device | Android Version | Compatibility | Known issues | Workaround |
 | :--- |:----:|:----:|:--- |:--- |
 | Google Pixel 4 | 10 | :sunny: | | |
-| Google Pixel 2 | 9/10 | :sunny: | | |
-| Nokia 6.1      | 9/10  | :sunny: | | |
+| Google Pixel 2 | 9/10/11 | :sunny: | | |
+| Nokia 6.1      | 9/10/11  | :sunny: | | |
 | Nokia 2      | 7.1  | :sunny: | | |
 | Samsung Galaxy S8 | 9  | :sunny: | | |
 | Sony Xperia XZ2 | 9  | :sunny: | | |

@@ -18,12 +18,17 @@ If you have feedback about your own device not listed here or if you know of a w
 | Google Pixel 4 | 10/11 | :sunny: | | |
 | Google Pixel 2 | 9/10/11 | :sunny: | | |
 | Nokia 6.1      | 9/10  | :sunny: | | |
-| Nokia 2      | 7.1  | :sunny: | | |
 | Samsung Galaxy S8 | 9  | :sunny: | | |
 | Sony Xperia XZ2 | 9  | :sunny: | | |
 | Huawei P20 Pro | 9  | :sunny: | | |
-| Huawei P9 | 7  | :sunny: | | |
 | Samsung Galaxy Note 10 | 9/10 | :sunny: | | |
+
+
+## Device/Compatibility table (for PAssist < 2.4.0 with support for Android 7.0 & 7.1)
+| Device | Android Version | Compatibility | Known issues | Workaround |
+| :--- |:----:|:----:|:--- |:--- |
+| Huawei P9 | 7  | :sunny: | | |
+| Nokia 2      | 7.1  | :sunny: | | |
 
 ***
 

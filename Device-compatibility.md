@@ -18,7 +18,7 @@ If you have feedback about your own device not listed here or if you know of a w
 | Google Pixel 5 | 11/12 | :sunny: | | |
 | Google Pixel 4a | 11/12 | :sunny: | | |
 | Google Pixel 4 | 10/11/12 | :sunny: | | |
-| Google Pixel 2 | 9/10/11 | :sunny: | | |
+| Google Pixel 2 | 9/10 | :sunny: | | |
 | Nokia 6.1      | 9/10  | :sunny: | | |
 | Samsung Galaxy S8 | 9  | :sunny: | | |
 | Sony Xperia XZ2 | 9  | :sunny: | | |

@@ -41,7 +41,7 @@ If you have feedback about your own device not listed here or if you know of a w
    * Set an operations center contact with a phone number that you can control - where you can send SMS from.
    * Set the on-call state to "manually on" via the context menu. 
      
-     ![Enable "Manually on"](https://github.com/frimtec/pikett-assist/blob/master/images/PAssist_21.png) ![Configured for testing](https://github.com/frimtec/pikett-assist/blob/master/images/PAssist_22.png)
+     ![Enable "Manually on"](https://github.com/frimtec/pikett-assist/blob/master/images/PAssist_activate_manuelly.png) ![Configured for testing](https://github.com/frimtec/pikett-assist/blob/master/images/PAssist_manuelly_activated.png)
 1. Lock the phone and let it untouched for about an hour - to ensure the device is in deep sleep mode.
 1. Send an SMS from the operations center phone number to your phone under test.
 1. Test for the critical features:

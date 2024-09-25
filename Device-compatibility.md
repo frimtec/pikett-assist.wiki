@@ -14,6 +14,7 @@ If you have feedback about your own device not listed here or if you know of a w
 ## Device/Compatibility table
 | Device | Android Version | Compatibility | Known issues | Workaround |
 | :--- |:----:|:----:|:--- |:--- |
+| Google Pixel 9 | 14 | :sunny: | | |
 | Google Pixel 8 | 14 | :sunny: | | |
 | Google Pixel 7 | 13/14 | :sunny: | | |
 | Google Pixel 6 | 12/13/14 | :sunny: | | |

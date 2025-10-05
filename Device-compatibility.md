@@ -45,7 +45,6 @@ If you have feedback about your own device not listed here or if you know of a w
      ![Enable "Manually on"](https://github.com/frimtec/pikett-assist/blob/master/images/PAssist_activate_manuelly.png) ![Configured for testing](https://github.com/frimtec/pikett-assist/blob/master/images/PAssist_manuelly_activated.png)
 1. Lock the phone and let it untouched for a few minutes - to ensure the device is in deep sleep mode.
 1. Send an SMS from the operations center phone number to your phone under test.
-1. Test for the critical features:
-   * F1: Within a few seconds, PAssist must start the on-call alarm.
+1. Within a few seconds, PAssist must start the on-call alarm.
 
      ![On-call alert view](https://github.com/frimtec/pikett-assist/blob/master/images/PAssist_on_call_alert.png)

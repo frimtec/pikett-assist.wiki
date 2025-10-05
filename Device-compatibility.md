@@ -4,7 +4,7 @@ PAssist is only reliable when the device is complient to the original Android sp
 
 ## Potential issues
 Especially the following features are critical for a reliable use of PAssist:
-* F1) On an SMS_RECEIVED event, the received SMS must be notified to all registered broadcast receivers, independently of the current sleep state (e.g. Huawei devices have a very aggressive battery optimization mode, which can hinder the proper delivery of SMS to registered apps during deep-sleep mode).
+* On an SMS_RECEIVED event, the received SMS must be notified to all registered broadcast receivers, independently of the current sleep state (e.g. Huawei devices have a very aggressive battery optimization mode, which can hinder the proper delivery of SMS to registered apps during deep-sleep mode).
 
 The following table shows whether PAssist runs smoothly or not on the listed devices.
 If you have feedback about your own device not listed here or if you know of a workaround for a listed issue, please let me know [frimtec@gmx.ch](mailto:frimtec@gmx.ch).
